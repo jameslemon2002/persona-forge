@@ -1,0 +1,132 @@
+{
+  "_source": {
+    "description": "Conditional probability tables computed from US Census Bureau ACS PUMS 2022 microdata",
+    "provider": "US Census Bureau, American Community Survey",
+    "url": "https://api.census.gov/data/2022/acs/acs1/pums",
+    "census_year": 2022,
+    "generated_by": "scripts/fetch_census_data.py",
+    "variables": ["AGEP", "SEX", "SCHL", "PINCP", "MAR", "ESR", "COW", "SOCP", "PWGTP"]
+  },
+  "marital_by_age": {
+    "18-25": {
+      "divorced": 0.0077,
+      "married": 0.0845,
+      "single": 0.862,
+      "widowed": 0.0004,
+      "partnered": 0.0454
+    },
+    "26-40": {
+      "divorced": 0.0755,
+      "married": 0.4805,
+      "single": 0.4188,
+      "widowed": 0.0032,
+      "partnered": 0.022
+    },
+    "41-60": {
+      "divorced": 0.1801,
+      "married": 0.638,
+      "single": 0.1527,
+      "widowed": 0.0212,
+      "partnered": 0.008
+    },
+    "61+": {
+      "divorced": 0.1725,
+      "married": 0.5768,
+      "single": 0.0723,
+      "widowed": 0.1746,
+      "partnered": 0.0038
+    }
+  },
+  "income_by_education": {
+    "no_formal": {
+      "low": 0.5841,
+      "lower_middle": 0.1976,
+      "middle": 0.1298,
+      "upper_middle": 0.0609,
+      "high": 0.0275
+    },
+    "primary": {
+      "low": 0.6063,
+      "lower_middle": 0.1824,
+      "middle": 0.1219,
+      "upper_middle": 0.0627,
+      "high": 0.0268
+    },
+    "secondary": {
+      "low": 0.3983,
+      "lower_middle": 0.202,
+      "middle": 0.1907,
+      "upper_middle": 0.136,
+      "high": 0.0729
+    },
+    "bachelor": {
+      "low": 0.2113,
+      "lower_middle": 0.1228,
+      "middle": 0.1816,
+      "upper_middle": 0.2239,
+      "high": 0.2603
+    },
+    "master": {
+      "low": 0.1362,
+      "lower_middle": 0.0823,
+      "middle": 0.143,
+      "upper_middle": 0.2475,
+      "high": 0.391
+    },
+    "doctorate": {
+      "low": 0.1055,
+      "lower_middle": 0.0631,
+      "middle": 0.1001,
+      "upper_middle": 0.2156,
+      "high": 0.5156
+    }
+  },
+  "occupation_by_age": {
+    "18-25": {
+      "blue_collar": 0.142,
+      "homemaker": 0.0379,
+      "management": 0.0222,
+      "military": 0.0151,
+      "professional": 0.0976,
+      "self_employed": 0.0249,
+      "service": 0.1421,
+      "student": 0.2486,
+      "unemployed": 0.0576,
+      "white_collar": 0.2119
+    },
+    "26-40": {
+      "blue_collar": 0.1417,
+      "homemaker": 0.1592,
+      "management": 0.0731,
+      "military": 0.0094,
+      "professional": 0.1951,
+      "self_employed": 0.0626,
+      "service": 0.0824,
+      "unemployed": 0.0339,
+      "white_collar": 0.2426
+    },
+    "41-60": {
+      "blue_collar": 0.1364,
+      "homemaker": 0.2024,
+      "management": 0.0803,
+      "military": 0.002,
+      "professional": 0.1473,
+      "self_employed": 0.0919,
+      "service": 0.0664,
+      "unemployed": 0.0244,
+      "white_collar": 0.2488
+    },
+    "61+": {
+      "blue_collar": 0.0414,
+      "homemaker": 0.0204,
+      "management": 0.0209,
+      "military": 0.0,
+      "professional": 0.0449,
+      "retired": 0.7048,
+      "self_employed": 0.0475,
+      "service": 0.0256,
+      "unemployed": 0.0079,
+      "white_collar": 0.0867
+    }
+  }
+}

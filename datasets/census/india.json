@@ -1,0 +1,197 @@
+{
+  "_source": {
+    "description": "Conditional probability tables derived from real data",
+    "methodology": "Occupation and income tables calibrated from US Census PUMS base distributions using World Bank country-level indicators. Marital status from published national census/survey reports.",
+    "world_bank_indicators": {
+      "agr_empl": {
+        "value": 41.6251,
+        "year": 2025,
+        "indicator_id": "SL.AGR.EMPL.ZS"
+      },
+      "ind_empl": {
+        "value": 25.8173,
+        "year": 2025,
+        "indicator_id": "SL.IND.EMPL.ZS"
+      },
+      "srv_empl": {
+        "value": 32.5576,
+        "year": 2025,
+        "indicator_id": "SL.SRV.EMPL.ZS"
+      },
+      "unemployment": {
+        "value": 4.219,
+        "year": 2025,
+        "indicator_id": "SL.UEM.TOTL.ZS"
+      },
+      "self_employed": {
+        "value": 74.9031,
+        "year": 2025,
+        "indicator_id": "SL.EMP.SELF.ZS"
+      },
+      "youth_lfp": {
+        "value": 31.204,
+        "year": 2025,
+        "indicator_id": "SL.TLF.ACTI.1524.ZS"
+      },
+      "lfp_total": {
+        "value": 55.658,
+        "year": 2025,
+        "indicator_id": "SL.TLF.CACT.ZS"
+      },
+      "tertiary_enroll": {
+        "value": 34.4185,
+        "year": 2024,
+        "indicator_id": "SE.TER.ENRR"
+      },
+      "secondary_enroll": {
+        "value": 78.1058,
+        "year": 2024,
+        "indicator_id": "SE.SEC.ENRR"
+      },
+      "literacy": {
+        "value": 81.7,
+        "year": 2023,
+        "indicator_id": "SE.ADT.LITR.ZS"
+      },
+      "pop_65plus": {
+        "value": 7.1465,
+        "year": 2024,
+        "indicator_id": "SP.POP.65UP.TO.ZS"
+      },
+      "urban_pop": {
+        "value": 35.3789,
+        "year": 2024,
+        "indicator_id": "SP.URB.TOTL.IN.ZS"
+      },
+      "life_expectancy": {
+        "value": 72.003,
+        "year": 2023,
+        "indicator_id": "SP.DYN.LE00.IN"
+      }
+    },
+    "marital_source": "Country-specific from published census/DHS data (see MARITAL_OVERRIDES in build script)",
+    "iso3": "IND",
+    "generated_by": "scripts/build_census_tables.py"
+  },
+  "marital_by_age": {
+    "18-25": {
+      "single": 0.5,
+      "partnered": 0.02,
+      "married": 0.46,
+      "divorced": 0.01,
+      "widowed": 0.01
+    },
+    "26-40": {
+      "single": 0.1,
+      "partnered": 0.01,
+      "married": 0.84,
+      "divorced": 0.02,
+      "widowed": 0.03
+    },
+    "41-60": {
+      "single": 0.03,
+      "partnered": 0.005,
+      "married": 0.82,
+      "divorced": 0.02,
+      "widowed": 0.125
+    },
+    "61+": {
+      "single": 0.02,
+      "partnered": 0.005,
+      "married": 0.55,
+      "divorced": 0.01,
+      "widowed": 0.415
+    }
+  },
+  "income_by_education": {
+    "no_formal": {
+      "low": 0.6351,
+      "lower_middle": 0.2153,
+      "middle": 0.1124,
+      "upper_middle": 0.0255,
+      "high": 0.0117
+    },
+    "primary": {
+      "low": 0.659,
+      "lower_middle": 0.1979,
+      "middle": 0.1054,
+      "upper_middle": 0.0263,
+      "high": 0.0113
+    },
+    "secondary": {
+      "low": 0.4783,
+      "lower_middle": 0.2427,
+      "middle": 0.1824,
+      "upper_middle": 0.0628,
+      "high": 0.0337
+    },
+    "bachelor": {
+      "low": 0.3174,
+      "lower_middle": 0.185,
+      "middle": 0.2176,
+      "upper_middle": 0.1296,
+      "high": 0.1504
+    },
+    "master": {
+      "low": 0.2356,
+      "lower_middle": 0.142,
+      "middle": 0.1969,
+      "upper_middle": 0.1651,
+      "high": 0.2604
+    },
+    "doctorate": {
+      "low": 0.2,
+      "lower_middle": 0.1189,
+      "middle": 0.15,
+      "upper_middle": 0.1567,
+      "high": 0.3744
+    }
+  },
+  "occupation_by_age": {
+    "18-25": {
+      "student": 0.5622,
+      "blue_collar": 0.2002,
+      "service": 0.0382,
+      "white_collar": 0.0403,
+      "professional": 0.0047,
+      "management": 0.0067,
+      "self_employed": 0.0753,
+      "military": 0.0141,
+      "homemaker": 0.0187,
+      "unemployed": 0.0395
+    },
+    "26-40": {
+      "blue_collar": 0.3382,
+      "service": 0.0377,
+      "white_collar": 0.0696,
+      "professional": 0.018,
+      "management": 0.0376,
+      "self_employed": 0.4338,
+      "military": 0.0064,
+      "homemaker": 0.0319,
+      "unemployed": 0.0269
+    },
+    "41-60": {
+      "blue_collar": 0.3098,
+      "service": 0.0265,
+      "white_collar": 0.0556,
+      "professional": 0.0138,
+      "management": 0.0433,
+      "self_employed": 0.4875,
+      "military": 0.0018,
+      "homemaker": 0.0362,
+      "unemployed": 0.0255
+    },
+    "61+": {
+      "retired": 0.5088,
+      "blue_collar": 0.0769,
+      "service": 0.0138,
+      "white_collar": 0.0184,
+      "professional": 0.006,
+      "management": 0.015,
+      "self_employed": 0.3169,
+      "homemaker": 0.0282,
+      "unemployed": 0.0161
+    }
+  }
+}

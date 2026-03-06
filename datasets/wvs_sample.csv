@@ -1,0 +1,101 @@
+respondent_id,age,gender,education,income_level,country,city_type,political_scale,religious_importance,trust_people,life_satisfaction,env_vs_economy,gender_equality,immigration_attitude
+1,34,female,bachelor,middle,Brazil,metropolitan,4,6,5,7,6,8,6
+2,52,male,secondary,lower_middle,United States,suburban,7,8,4,6,3,5,3
+3,28,female,master,upper_middle,Germany,urban,3,2,7,8,8,9,8
+4,45,male,bachelor,middle,India,urban,5,9,5,6,4,4,5
+5,67,male,primary,low,Mexico,rural,6,9,3,5,3,4,3
+6,23,female,bachelor,lower_middle,Japan,metropolitan,4,3,4,5,7,7,5
+7,41,male,doctorate,high,United Kingdom,urban,3,2,6,7,7,8,7
+8,55,female,secondary,middle,Nigeria,urban,6,10,4,5,3,3,4
+9,31,non_binary,master,upper_middle,Canada,metropolitan,2,1,7,8,9,9,9
+10,38,male,bachelor,middle,South Korea,metropolitan,5,4,4,6,6,6,5
+11,72,female,primary,low,Egypt,rural,7,10,3,4,2,2,3
+12,29,male,master,upper_middle,Sweden,urban,3,1,8,8,9,9,8
+13,44,female,bachelor,middle,Australia,suburban,5,5,6,7,6,7,6
+14,60,male,secondary,lower_middle,Russia,urban,6,5,3,4,3,4,4
+15,26,female,bachelor,lower_middle,Colombia,urban,4,7,5,6,5,7,6
+16,48,male,bachelor,upper_middle,France,metropolitan,4,3,5,6,7,7,7
+17,35,female,secondary,middle,Turkey,suburban,6,8,4,5,4,4,4
+18,22,male,secondary,low,Philippines,rural,5,9,6,5,3,5,5
+19,57,female,master,high,Netherlands,urban,3,2,7,8,8,9,8
+20,33,male,bachelor,middle,Argentina,metropolitan,4,5,4,6,5,6,6
+21,40,female,doctorate,high,United States,metropolitan,2,1,6,7,8,9,8
+22,65,male,primary,lower_middle,China,rural,5,3,5,6,4,4,5
+23,27,female,master,middle,Spain,urban,3,3,6,7,7,8,7
+24,50,male,secondary,middle,Poland,suburban,6,8,4,5,4,5,4
+25,36,female,bachelor,upper_middle,South Africa,urban,5,7,3,5,5,6,5
+26,43,male,bachelor,middle,Italy,urban,5,6,4,6,5,6,5
+27,19,female,secondary,low,Kenya,rural,5,8,5,4,3,5,5
+28,58,male,master,high,Switzerland,urban,5,3,7,8,7,8,7
+29,30,non_binary,bachelor,lower_middle,United States,urban,2,1,5,6,8,9,8
+30,47,female,secondary,middle,Thailand,suburban,5,9,6,6,4,5,5
+31,25,male,bachelor,lower_middle,Chile,metropolitan,3,4,5,6,6,7,6
+32,62,female,primary,low,India,rural,6,10,4,4,3,3,4
+33,37,male,master,upper_middle,Germany,metropolitan,4,2,7,7,8,8,7
+34,54,female,bachelor,middle,Brazil,suburban,5,7,4,5,5,6,5
+35,21,male,secondary,low,Nigeria,urban,5,8,4,4,3,4,4
+36,42,female,doctorate,high,Japan,metropolitan,4,2,5,7,7,7,6
+37,70,male,secondary,lower_middle,United Kingdom,rural,7,6,5,6,4,5,4
+38,32,female,bachelor,middle,Mexico,urban,4,7,4,5,5,6,5
+39,46,male,bachelor,upper_middle,Australia,suburban,6,4,6,7,5,7,6
+40,28,female,master,middle,South Korea,metropolitan,3,2,5,6,7,7,6
+41,53,male,primary,lower_middle,Egypt,urban,7,10,3,4,2,2,3
+42,39,female,bachelor,middle,Canada,urban,4,3,7,7,7,8,7
+43,24,male,bachelor,lower_middle,Colombia,metropolitan,4,6,5,6,5,6,6
+44,61,female,secondary,middle,Russia,suburban,5,4,3,5,4,5,4
+45,34,male,master,upper_middle,France,metropolitan,3,2,6,7,8,8,7
+46,49,female,bachelor,middle,Turkey,urban,6,8,4,5,4,4,4
+47,20,male,secondary,low,Philippines,urban,5,9,6,5,3,5,5
+48,56,female,master,high,Sweden,metropolitan,2,1,8,8,9,9,9
+49,41,male,bachelor,middle,Argentina,urban,5,5,4,6,5,6,5
+50,29,female,bachelor,upper_middle,Netherlands,urban,3,1,7,8,8,9,8
+51,66,male,secondary,lower_middle,Poland,rural,7,9,3,5,3,4,3
+52,33,female,master,middle,Spain,metropolitan,3,3,6,7,7,8,7
+53,45,male,bachelor,upper_middle,South Africa,urban,5,6,3,5,4,5,5
+54,38,female,bachelor,middle,Italy,urban,4,5,5,6,6,7,6
+55,23,male,secondary,low,Kenya,urban,5,7,4,4,3,5,5
+56,59,female,doctorate,high,United States,metropolitan,3,2,6,7,8,8,8
+57,36,male,bachelor,middle,China,metropolitan,5,2,5,6,5,5,5
+58,48,female,secondary,middle,Thailand,suburban,5,9,6,6,4,5,5
+59,27,male,master,upper_middle,Chile,urban,3,3,6,7,7,8,7
+60,71,female,primary,low,Mexico,rural,6,10,3,4,3,4,3
+61,31,male,bachelor,middle,India,metropolitan,4,7,5,6,4,5,5
+62,44,female,master,high,United Kingdom,urban,4,3,6,7,7,8,7
+63,55,male,secondary,middle,Brazil,suburban,6,7,4,5,4,5,4
+64,26,female,bachelor,lower_middle,Germany,urban,3,2,7,7,8,9,8
+65,40,male,bachelor,upper_middle,Japan,metropolitan,5,3,5,6,6,6,5
+66,63,female,primary,lower_middle,Nigeria,rural,6,9,3,4,2,3,3
+67,35,male,master,middle,Canada,urban,4,2,7,7,7,8,7
+68,52,female,bachelor,middle,Australia,suburban,5,5,6,7,6,7,6
+69,22,male,secondary,low,Egypt,urban,6,10,3,4,2,3,3
+70,47,female,doctorate,high,France,metropolitan,3,2,6,7,8,8,7
+71,30,male,bachelor,middle,Colombia,urban,4,6,5,6,5,7,6
+72,58,female,secondary,lower_middle,Russia,suburban,6,5,3,4,3,4,4
+73,37,male,master,upper_middle,Switzerland,urban,5,3,7,8,7,8,7
+74,43,female,bachelor,middle,South Korea,metropolitan,4,4,5,6,6,7,6
+75,25,non_binary,bachelor,lower_middle,Sweden,urban,2,1,8,8,9,9,9
+76,68,male,primary,low,India,rural,7,10,4,4,3,3,3
+77,33,female,bachelor,middle,Mexico,metropolitan,4,6,4,5,5,6,5
+78,50,male,bachelor,upper_middle,United Kingdom,urban,5,4,6,7,6,7,6
+79,28,female,master,middle,Netherlands,metropolitan,3,1,7,8,8,9,8
+80,46,male,secondary,middle,Turkey,suburban,6,8,4,5,4,4,4
+81,21,female,secondary,low,Philippines,urban,5,8,6,5,4,5,5
+82,57,male,master,high,Germany,metropolitan,4,2,7,7,8,8,7
+83,39,female,bachelor,middle,Argentina,urban,4,5,5,6,5,6,6
+84,64,male,secondary,lower_middle,China,rural,6,3,4,5,4,4,5
+85,32,female,master,upper_middle,Spain,urban,3,3,6,7,7,8,7
+86,41,male,bachelor,middle,Italy,metropolitan,5,6,5,6,5,6,5
+87,24,female,bachelor,lower_middle,Chile,urban,3,4,6,7,7,8,7
+88,53,male,primary,lower_middle,Poland,suburban,7,8,3,5,3,4,3
+89,36,female,doctorate,high,Canada,metropolitan,3,1,7,8,8,9,8
+90,49,male,bachelor,middle,South Africa,urban,5,6,3,5,4,5,4
+91,29,male,bachelor,middle,Brazil,metropolitan,4,5,5,6,5,6,6
+92,60,female,secondary,lower_middle,Japan,suburban,5,4,5,6,6,6,5
+93,42,male,master,upper_middle,United States,urban,4,3,6,7,7,8,7
+94,35,female,bachelor,middle,Australia,urban,5,4,6,7,6,7,6
+95,19,male,secondary,low,Nigeria,rural,5,9,4,4,3,4,4
+96,51,female,bachelor,middle,France,urban,4,3,6,7,7,7,7
+97,27,male,master,upper_middle,South Korea,metropolitan,4,3,5,6,7,7,6
+98,44,female,bachelor,middle,Thailand,suburban,5,8,6,6,5,5,5
+99,38,male,bachelor,upper_middle,Switzerland,urban,5,3,7,7,7,8,7
+100,73,female,primary,low,Mexico,rural,6,10,3,4,3,3,3

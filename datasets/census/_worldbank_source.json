@@ -1,0 +1,910 @@
+{
+  "australia": {
+    "agr_empl": {
+      "value": 2.1761,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 19.2931,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 78.5307,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 4.09,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 16.1049,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 70.166,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 66.537,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 104.6484,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 134.0992,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "pop_65plus": {
+      "value": 17.73,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 87.6021,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 83.0512,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "brazil": {
+    "agr_empl": {
+      "value": 7.6278,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 20.2131,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 72.1591,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 5.97,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 30.2939,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 54.634,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 63.139,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 60.3906,
+      "year": 2022,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 106.0312,
+      "year": 2022,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 94.8005,
+      "year": 2024,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 11.0492,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 87.8959,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 75.848,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "canada": {
+    "agr_empl": {
+      "value": 1.1047,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 18.7484,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 80.1469,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 6.907,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 12.9099,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 63.051,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 64.516,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 76.2586,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 104.2876,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "pop_65plus": {
+      "value": 19.7996,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 82.7003,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 81.6466,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "china": {
+    "agr_empl": {
+      "value": 21.6769,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 31.7923,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 46.5308,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 4.615,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 37.668,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 49.282,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 64.551,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 76.8758,
+      "year": 2024,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 92.2603,
+      "year": 2012,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 96.74,
+      "year": 2020,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 14.6653,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 65.8947,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 77.953,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "germany": {
+    "agr_empl": {
+      "value": 1.071,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 25.9742,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 72.9548,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 3.711,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 8.1492,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 54.624,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 60.571,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 78.5947,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 100.6031,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "pop_65plus": {
+      "value": 23.1956,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 82.0211,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 80.5415,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "united_kingdom": {
+    "agr_empl": {
+      "value": 0.8513,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 15.9141,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 83.2346,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 4.746,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 13.1487,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 52.445,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 61.369,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 80.4988,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 112.4036,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "pop_65plus": {
+      "value": 19.4998,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 83.243,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 81.2381,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "indonesia": {
+    "agr_empl": {
+      "value": 27.2969,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 22.5332,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 50.1699,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 3.237,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 53.337,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 46.003,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 67.965,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 44.8813,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 97.1702,
+      "year": 2025,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 96.0,
+      "year": 2020,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 7.2886,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 58.751,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 71.146,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "india": {
+    "agr_empl": {
+      "value": 41.6251,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 25.8173,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 32.5576,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 4.219,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 74.9031,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 31.204,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 55.658,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 34.4185,
+      "year": 2024,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 78.1058,
+      "year": 2024,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 81.7,
+      "year": 2023,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 7.1465,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 35.3789,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 72.003,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "japan": {
+    "agr_empl": {
+      "value": 2.8137,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 23.2287,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 73.9576,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 2.451,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 9.0508,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 51.157,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 63.448,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 64.8912,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 102.3444,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "pop_65plus": {
+      "value": 29.7808,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 92.1902,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 84.0412,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "south_korea": {
+    "agr_empl": {
+      "value": 5.1038,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 23.3828,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 71.5134,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 2.683,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 22.6696,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 25.818,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 64.351,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 106.7092,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 96.2984,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 97.97,
+      "year": 2008,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 19.2735,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 81.1683,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 83.4293,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "mexico": {
+    "agr_empl": {
+      "value": 11.4004,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 24.5203,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 64.0793,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 2.673,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 30.8452,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 45.014,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 61.609,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 47.4747,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 102.0555,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 95.9041,
+      "year": 2025,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 8.2486,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 79.7539,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 75.069,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "nigeria": {
+    "agr_empl": {
+      "value": 33.5337,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 17.0099,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 49.4564,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 3.064,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 86.152,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 64.784,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 82.517,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 9.7415,
+      "year": 2011,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 46.8932,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 70.41,
+      "year": 2024,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 3.0487,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 62.9756,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 54.462,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "united_states": {
+    "agr_empl": {
+      "value": 1.5249,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 18.9123,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 79.5628,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 4.198,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 6.0738,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 50.83,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 61.704,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 79.3619,
+      "year": 2022,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 97.4735,
+      "year": 2022,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "pop_65plus": {
+      "value": 17.9287,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 80.1248,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 78.3854,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  },
+  "south_africa": {
+    "agr_empl": {
+      "value": 5.4071,
+      "year": 2025,
+      "indicator": "SL.AGR.EMPL.ZS"
+    },
+    "ind_empl": {
+      "value": 20.7597,
+      "year": 2025,
+      "indicator": "SL.IND.EMPL.ZS"
+    },
+    "srv_empl": {
+      "value": 73.8332,
+      "year": 2025,
+      "indicator": "SL.SRV.EMPL.ZS"
+    },
+    "unemployment": {
+      "value": 32.391,
+      "year": 2025,
+      "indicator": "SL.UEM.TOTL.ZS"
+    },
+    "self_employed": {
+      "value": 17.2734,
+      "year": 2025,
+      "indicator": "SL.EMP.SELF.ZS"
+    },
+    "youth_lfp": {
+      "value": 26.828,
+      "year": 2025,
+      "indicator": "SL.TLF.ACTI.1524.ZS"
+    },
+    "lfp_total": {
+      "value": 55.584,
+      "year": 2025,
+      "indicator": "SL.TLF.CACT.ZS"
+    },
+    "tertiary_enroll": {
+      "value": 23.4938,
+      "year": 2023,
+      "indicator": "SE.TER.ENRR"
+    },
+    "secondary_enroll": {
+      "value": 104.1335,
+      "year": 2023,
+      "indicator": "SE.SEC.ENRR"
+    },
+    "literacy": {
+      "value": 91.15,
+      "year": 2024,
+      "indicator": "SE.ADT.LITR.ZS"
+    },
+    "pop_65plus": {
+      "value": 6.6905,
+      "year": 2024,
+      "indicator": "SP.POP.65UP.TO.ZS"
+    },
+    "urban_pop": {
+      "value": 63.6918,
+      "year": 2024,
+      "indicator": "SP.URB.TOTL.IN.ZS"
+    },
+    "life_expectancy": {
+      "value": 66.139,
+      "year": 2023,
+      "indicator": "SP.DYN.LE00.IN"
+    }
+  }
+}

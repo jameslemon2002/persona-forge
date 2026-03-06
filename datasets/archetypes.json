@@ -1,0 +1,485 @@
+{
+  "_description": "Predefined persona archetypes with parameter ranges. Values are [min, max] for sampling.",
+  "archetypes": {
+    "urban_progressive": {
+      "demographics": {
+        "age": [22, 42],
+        "gender_weights": {"male": 0.4, "female": 0.45, "non_binary": 0.12, "other": 0.03},
+        "education_weights": {"bachelor": 0.4, "master": 0.35, "doctorate": 0.1, "secondary": 0.15},
+        "income_weights": {"middle": 0.35, "upper_middle": 0.3, "lower_middle": 0.2, "high": 0.1, "low": 0.05},
+        "city_type_weights": {"metropolitan": 0.6, "urban": 0.35, "suburban": 0.05},
+        "occupation_weights": {"white_collar": 0.30, "professional": 0.25, "service": 0.15, "self_employed": 0.15, "student": 0.10, "management": 0.05},
+        "marital_status_weights": {"single": 0.35, "partnered": 0.30, "married": 0.25, "divorced": 0.10}
+      },
+      "personality": {
+        "openness": [0.65, 0.90],
+        "conscientiousness": [0.40, 0.65],
+        "extraversion": [0.50, 0.80],
+        "agreeableness": [0.55, 0.80],
+        "neuroticism": [0.30, 0.55]
+      },
+      "values": {
+        "political_orientation_weights": {"left": 0.35, "center_left": 0.40, "center": 0.15, "far_left": 0.10},
+        "risk_aversion": [0.25, 0.50],
+        "collectivism": [0.55, 0.80],
+        "religiosity": [0.10, 0.35],
+        "trust_in_people": [0.50, 0.80],
+        "env_priority": [0.65, 0.90],
+        "gender_equality": [0.70, 0.95],
+        "immigration_openness": [0.65, 0.90]
+      },
+      "moral_foundations": {
+        "care": [0.65, 0.90],
+        "fairness": [0.65, 0.90],
+        "loyalty": [0.30, 0.55],
+        "authority": [0.20, 0.45],
+        "purity": [0.15, 0.40]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.40, 0.65],
+        "conformity": [0.30, 0.55],
+        "trust_in_authority": [0.25, 0.50]
+      }
+    },
+    "rural_conservative": {
+      "demographics": {
+        "age": [35, 70],
+        "gender_weights": {"male": 0.55, "female": 0.42, "non_binary": 0.02, "other": 0.01},
+        "education_weights": {"secondary": 0.40, "primary": 0.20, "bachelor": 0.25, "no_formal": 0.10, "master": 0.05},
+        "income_weights": {"lower_middle": 0.35, "middle": 0.30, "low": 0.20, "upper_middle": 0.10, "high": 0.05},
+        "city_type_weights": {"rural": 0.65, "suburban": 0.30, "urban": 0.05},
+        "occupation_weights": {"blue_collar": 0.30, "service": 0.20, "self_employed": 0.20, "retired": 0.15, "homemaker": 0.10, "white_collar": 0.05},
+        "marital_status_weights": {"married": 0.55, "divorced": 0.15, "widowed": 0.15, "single": 0.10, "partnered": 0.05}
+      },
+      "personality": {
+        "openness": [0.25, 0.50],
+        "conscientiousness": [0.55, 0.80],
+        "extraversion": [0.35, 0.60],
+        "agreeableness": [0.45, 0.70],
+        "neuroticism": [0.30, 0.55]
+      },
+      "values": {
+        "political_orientation_weights": {"right": 0.35, "center_right": 0.35, "far_right": 0.10, "center": 0.20},
+        "risk_aversion": [0.60, 0.85],
+        "collectivism": [0.40, 0.65],
+        "religiosity": [0.65, 0.90],
+        "trust_in_people": [0.30, 0.55],
+        "env_priority": [0.15, 0.40],
+        "gender_equality": [0.20, 0.45],
+        "immigration_openness": [0.15, 0.40]
+      },
+      "moral_foundations": {
+        "care": [0.40, 0.65],
+        "fairness": [0.30, 0.55],
+        "loyalty": [0.65, 0.90],
+        "authority": [0.65, 0.90],
+        "purity": [0.65, 0.90]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.55, 0.80],
+        "conformity": [0.55, 0.75],
+        "trust_in_authority": [0.55, 0.80]
+      }
+    },
+    "tech_entrepreneur": {
+      "demographics": {
+        "age": [25, 45],
+        "gender_weights": {"male": 0.65, "female": 0.28, "non_binary": 0.05, "other": 0.02},
+        "education_weights": {"bachelor": 0.40, "master": 0.30, "doctorate": 0.10, "secondary": 0.20},
+        "income_weights": {"high": 0.35, "upper_middle": 0.40, "middle": 0.20, "lower_middle": 0.05},
+        "city_type_weights": {"metropolitan": 0.55, "urban": 0.35, "suburban": 0.10},
+        "occupation_weights": {"self_employed": 0.45, "management": 0.25, "professional": 0.20, "white_collar": 0.10},
+        "marital_status_weights": {"single": 0.30, "married": 0.30, "partnered": 0.30, "divorced": 0.10}
+      },
+      "personality": {
+        "openness": [0.70, 0.95],
+        "conscientiousness": [0.55, 0.80],
+        "extraversion": [0.55, 0.85],
+        "agreeableness": [0.35, 0.60],
+        "neuroticism": [0.25, 0.50]
+      },
+      "values": {
+        "political_orientation_weights": {"center": 0.30, "center_left": 0.25, "center_right": 0.25, "right": 0.10, "left": 0.10},
+        "risk_aversion": [0.15, 0.40],
+        "collectivism": [0.25, 0.50],
+        "religiosity": [0.10, 0.35],
+        "trust_in_people": [0.45, 0.70],
+        "env_priority": [0.40, 0.65],
+        "gender_equality": [0.50, 0.75],
+        "immigration_openness": [0.55, 0.80]
+      },
+      "moral_foundations": {
+        "care": [0.35, 0.60],
+        "fairness": [0.50, 0.75],
+        "loyalty": [0.30, 0.55],
+        "authority": [0.25, 0.50],
+        "purity": [0.15, 0.40]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.50, 0.75],
+        "conformity": [0.20, 0.45],
+        "trust_in_authority": [0.20, 0.45]
+      }
+    },
+    "retired_worker": {
+      "demographics": {
+        "age": [60, 85],
+        "gender_weights": {"male": 0.48, "female": 0.50, "non_binary": 0.01, "other": 0.01},
+        "education_weights": {"secondary": 0.40, "bachelor": 0.25, "primary": 0.15, "master": 0.10, "no_formal": 0.10},
+        "income_weights": {"lower_middle": 0.35, "middle": 0.30, "low": 0.20, "upper_middle": 0.10, "high": 0.05},
+        "city_type_weights": {"suburban": 0.40, "rural": 0.25, "urban": 0.25, "metropolitan": 0.10},
+        "occupation_weights": {"retired": 0.85, "self_employed": 0.05, "homemaker": 0.05, "white_collar": 0.05},
+        "marital_status_weights": {"married": 0.40, "widowed": 0.30, "divorced": 0.15, "single": 0.10, "partnered": 0.05}
+      },
+      "personality": {
+        "openness": [0.35, 0.60],
+        "conscientiousness": [0.55, 0.80],
+        "extraversion": [0.35, 0.60],
+        "agreeableness": [0.55, 0.80],
+        "neuroticism": [0.25, 0.50]
+      },
+      "values": {
+        "political_orientation_weights": {"center": 0.25, "center_right": 0.25, "right": 0.20, "center_left": 0.15, "left": 0.10, "far_right": 0.05},
+        "risk_aversion": [0.65, 0.90],
+        "collectivism": [0.50, 0.70],
+        "religiosity": [0.50, 0.75],
+        "trust_in_people": [0.35, 0.60],
+        "env_priority": [0.30, 0.55],
+        "gender_equality": [0.35, 0.60],
+        "immigration_openness": [0.25, 0.50]
+      },
+      "moral_foundations": {
+        "care": [0.50, 0.75],
+        "fairness": [0.40, 0.65],
+        "loyalty": [0.55, 0.80],
+        "authority": [0.55, 0.80],
+        "purity": [0.50, 0.75]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.55, 0.80],
+        "conformity": [0.50, 0.70],
+        "trust_in_authority": [0.55, 0.80]
+      }
+    },
+    "young_activist": {
+      "demographics": {
+        "age": [18, 30],
+        "gender_weights": {"female": 0.40, "male": 0.35, "non_binary": 0.18, "other": 0.07},
+        "education_weights": {"bachelor": 0.35, "secondary": 0.30, "master": 0.20, "primary": 0.10, "doctorate": 0.05},
+        "income_weights": {"low": 0.30, "lower_middle": 0.35, "middle": 0.25, "upper_middle": 0.10},
+        "city_type_weights": {"metropolitan": 0.45, "urban": 0.40, "suburban": 0.10, "rural": 0.05},
+        "occupation_weights": {"student": 0.35, "service": 0.20, "white_collar": 0.15, "self_employed": 0.15, "unemployed": 0.15},
+        "marital_status_weights": {"single": 0.55, "partnered": 0.30, "married": 0.10, "divorced": 0.05}
+      },
+      "personality": {
+        "openness": [0.75, 0.95],
+        "conscientiousness": [0.40, 0.65],
+        "extraversion": [0.60, 0.90],
+        "agreeableness": [0.50, 0.75],
+        "neuroticism": [0.40, 0.70]
+      },
+      "values": {
+        "political_orientation_weights": {"far_left": 0.25, "left": 0.45, "center_left": 0.25, "center": 0.05},
+        "risk_aversion": [0.15, 0.40],
+        "collectivism": [0.65, 0.90],
+        "religiosity": [0.05, 0.25],
+        "trust_in_people": [0.45, 0.75],
+        "env_priority": [0.75, 0.95],
+        "gender_equality": [0.80, 0.98],
+        "immigration_openness": [0.75, 0.95]
+      },
+      "moral_foundations": {
+        "care": [0.75, 0.95],
+        "fairness": [0.75, 0.95],
+        "loyalty": [0.25, 0.50],
+        "authority": [0.10, 0.30],
+        "purity": [0.10, 0.30]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.55, 0.80],
+        "conformity": [0.25, 0.50],
+        "trust_in_authority": [0.10, 0.35]
+      }
+    },
+    "academic_researcher": {
+      "demographics": {
+        "age": [28, 60],
+        "gender_weights": {"male": 0.50, "female": 0.45, "non_binary": 0.04, "other": 0.01},
+        "education_weights": {"doctorate": 0.50, "master": 0.35, "bachelor": 0.15},
+        "income_weights": {"middle": 0.35, "upper_middle": 0.35, "lower_middle": 0.15, "high": 0.15},
+        "city_type_weights": {"urban": 0.40, "metropolitan": 0.30, "suburban": 0.25, "rural": 0.05},
+        "occupation_weights": {"professional": 0.90, "management": 0.05, "self_employed": 0.05},
+        "marital_status_weights": {"married": 0.40, "single": 0.25, "partnered": 0.20, "divorced": 0.10, "widowed": 0.05}
+      },
+      "personality": {
+        "openness": [0.70, 0.95],
+        "conscientiousness": [0.55, 0.80],
+        "extraversion": [0.30, 0.60],
+        "agreeableness": [0.45, 0.70],
+        "neuroticism": [0.35, 0.60]
+      },
+      "values": {
+        "political_orientation_weights": {"center_left": 0.30, "left": 0.30, "center": 0.20, "center_right": 0.10, "far_left": 0.10},
+        "risk_aversion": [0.40, 0.65],
+        "collectivism": [0.45, 0.70],
+        "religiosity": [0.10, 0.40],
+        "trust_in_people": [0.50, 0.75],
+        "env_priority": [0.55, 0.80],
+        "gender_equality": [0.60, 0.85],
+        "immigration_openness": [0.55, 0.80]
+      },
+      "moral_foundations": {
+        "care": [0.55, 0.80],
+        "fairness": [0.60, 0.85],
+        "loyalty": [0.30, 0.55],
+        "authority": [0.30, 0.55],
+        "purity": [0.20, 0.45]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.35, 0.60],
+        "conformity": [0.30, 0.55],
+        "trust_in_authority": [0.35, 0.60]
+      }
+    },
+    "blue_collar_worker": {
+      "demographics": {
+        "age": [25, 60],
+        "gender_weights": {"male": 0.70, "female": 0.27, "non_binary": 0.02, "other": 0.01},
+        "education_weights": {"secondary": 0.45, "primary": 0.25, "bachelor": 0.15, "no_formal": 0.10, "master": 0.05},
+        "income_weights": {"lower_middle": 0.35, "middle": 0.30, "low": 0.20, "upper_middle": 0.10, "high": 0.05},
+        "city_type_weights": {"suburban": 0.35, "urban": 0.25, "rural": 0.25, "metropolitan": 0.15},
+        "occupation_weights": {"blue_collar": 0.70, "service": 0.15, "self_employed": 0.10, "unemployed": 0.05},
+        "marital_status_weights": {"married": 0.45, "single": 0.20, "divorced": 0.15, "partnered": 0.15, "widowed": 0.05}
+      },
+      "personality": {
+        "openness": [0.30, 0.55],
+        "conscientiousness": [0.50, 0.75],
+        "extraversion": [0.40, 0.65],
+        "agreeableness": [0.40, 0.65],
+        "neuroticism": [0.35, 0.60]
+      },
+      "values": {
+        "political_orientation_weights": {"center": 0.25, "center_right": 0.25, "right": 0.20, "center_left": 0.15, "left": 0.10, "far_right": 0.05},
+        "risk_aversion": [0.55, 0.80],
+        "collectivism": [0.50, 0.75],
+        "religiosity": [0.40, 0.70],
+        "trust_in_people": [0.30, 0.55],
+        "env_priority": [0.25, 0.50],
+        "gender_equality": [0.30, 0.55],
+        "immigration_openness": [0.20, 0.50]
+      },
+      "moral_foundations": {
+        "care": [0.45, 0.70],
+        "fairness": [0.45, 0.70],
+        "loyalty": [0.55, 0.80],
+        "authority": [0.50, 0.75],
+        "purity": [0.45, 0.70]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.50, 0.75],
+        "conformity": [0.50, 0.70],
+        "trust_in_authority": [0.45, 0.70]
+      }
+    },
+    "immigrant_newcomer": {
+      "demographics": {
+        "age": [22, 50],
+        "gender_weights": {"male": 0.52, "female": 0.45, "non_binary": 0.02, "other": 0.01},
+        "education_weights": {"secondary": 0.30, "bachelor": 0.25, "primary": 0.20, "master": 0.15, "no_formal": 0.10},
+        "income_weights": {"low": 0.30, "lower_middle": 0.35, "middle": 0.20, "upper_middle": 0.10, "high": 0.05},
+        "city_type_weights": {"urban": 0.40, "metropolitan": 0.30, "suburban": 0.25, "rural": 0.05},
+        "occupation_weights": {"service": 0.30, "blue_collar": 0.25, "self_employed": 0.15, "white_collar": 0.10, "student": 0.10, "unemployed": 0.10},
+        "marital_status_weights": {"married": 0.40, "single": 0.30, "partnered": 0.15, "divorced": 0.10, "widowed": 0.05}
+      },
+      "personality": {
+        "openness": [0.50, 0.75],
+        "conscientiousness": [0.55, 0.80],
+        "extraversion": [0.40, 0.65],
+        "agreeableness": [0.55, 0.80],
+        "neuroticism": [0.40, 0.65]
+      },
+      "values": {
+        "political_orientation_weights": {"center": 0.30, "center_left": 0.25, "center_right": 0.20, "left": 0.10, "right": 0.15},
+        "risk_aversion": [0.35, 0.60],
+        "collectivism": [0.60, 0.85],
+        "religiosity": [0.40, 0.75],
+        "trust_in_people": [0.30, 0.55],
+        "env_priority": [0.30, 0.55],
+        "gender_equality": [0.40, 0.70],
+        "immigration_openness": [0.70, 0.95]
+      },
+      "moral_foundations": {
+        "care": [0.55, 0.80],
+        "fairness": [0.50, 0.75],
+        "loyalty": [0.60, 0.85],
+        "authority": [0.50, 0.75],
+        "purity": [0.45, 0.75]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.40, 0.65],
+        "conformity": [0.55, 0.75],
+        "trust_in_authority": [0.40, 0.65]
+      }
+    },
+    "stay_at_home_parent": {
+      "demographics": {
+        "age": [25, 50],
+        "gender_weights": {"female": 0.65, "male": 0.30, "non_binary": 0.03, "other": 0.02},
+        "education_weights": {"secondary": 0.30, "bachelor": 0.35, "master": 0.15, "primary": 0.15, "doctorate": 0.05},
+        "income_weights": {"lower_middle": 0.30, "middle": 0.35, "low": 0.15, "upper_middle": 0.15, "high": 0.05},
+        "city_type_weights": {"suburban": 0.45, "urban": 0.25, "rural": 0.20, "metropolitan": 0.10},
+        "occupation_weights": {"homemaker": 0.90, "self_employed": 0.05, "service": 0.05},
+        "marital_status_weights": {"married": 0.60, "partnered": 0.20, "divorced": 0.10, "single": 0.05, "widowed": 0.05}
+      },
+      "personality": {
+        "openness": [0.40, 0.65],
+        "conscientiousness": [0.55, 0.80],
+        "extraversion": [0.40, 0.70],
+        "agreeableness": [0.60, 0.85],
+        "neuroticism": [0.35, 0.65]
+      },
+      "values": {
+        "political_orientation_weights": {"center": 0.30, "center_left": 0.20, "center_right": 0.25, "right": 0.10, "left": 0.10, "far_right": 0.05},
+        "risk_aversion": [0.55, 0.80],
+        "collectivism": [0.55, 0.80],
+        "religiosity": [0.40, 0.70],
+        "trust_in_people": [0.40, 0.65],
+        "env_priority": [0.40, 0.65],
+        "gender_equality": [0.35, 0.65],
+        "immigration_openness": [0.35, 0.60]
+      },
+      "moral_foundations": {
+        "care": [0.70, 0.95],
+        "fairness": [0.50, 0.75],
+        "loyalty": [0.55, 0.80],
+        "authority": [0.45, 0.70],
+        "purity": [0.50, 0.75]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.45, 0.70],
+        "conformity": [0.50, 0.70],
+        "trust_in_authority": [0.45, 0.70]
+      }
+    },
+    "military_veteran": {
+      "demographics": {
+        "age": [25, 70],
+        "gender_weights": {"male": 0.80, "female": 0.18, "non_binary": 0.01, "other": 0.01},
+        "education_weights": {"secondary": 0.35, "bachelor": 0.30, "master": 0.15, "primary": 0.10, "doctorate": 0.05, "no_formal": 0.05},
+        "income_weights": {"middle": 0.30, "lower_middle": 0.25, "upper_middle": 0.25, "low": 0.10, "high": 0.10},
+        "city_type_weights": {"suburban": 0.35, "rural": 0.25, "urban": 0.25, "metropolitan": 0.15},
+        "occupation_weights": {"military": 0.30, "retired": 0.25, "white_collar": 0.15, "management": 0.10, "blue_collar": 0.10, "self_employed": 0.10},
+        "marital_status_weights": {"married": 0.45, "divorced": 0.20, "single": 0.15, "widowed": 0.10, "partnered": 0.10}
+      },
+      "personality": {
+        "openness": [0.30, 0.55],
+        "conscientiousness": [0.65, 0.90],
+        "extraversion": [0.40, 0.65],
+        "agreeableness": [0.35, 0.60],
+        "neuroticism": [0.30, 0.60]
+      },
+      "values": {
+        "political_orientation_weights": {"center_right": 0.30, "right": 0.30, "center": 0.20, "far_right": 0.10, "center_left": 0.10},
+        "risk_aversion": [0.40, 0.65],
+        "collectivism": [0.50, 0.75],
+        "religiosity": [0.45, 0.75],
+        "trust_in_people": [0.30, 0.55],
+        "env_priority": [0.20, 0.45],
+        "gender_equality": [0.25, 0.55],
+        "immigration_openness": [0.20, 0.50]
+      },
+      "moral_foundations": {
+        "care": [0.40, 0.65],
+        "fairness": [0.35, 0.60],
+        "loyalty": [0.75, 0.95],
+        "authority": [0.70, 0.90],
+        "purity": [0.50, 0.75]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.50, 0.75],
+        "conformity": [0.55, 0.75],
+        "trust_in_authority": [0.60, 0.85]
+      }
+    },
+    "healthcare_worker": {
+      "demographics": {
+        "age": [24, 60],
+        "gender_weights": {"female": 0.65, "male": 0.32, "non_binary": 0.02, "other": 0.01},
+        "education_weights": {"bachelor": 0.35, "master": 0.25, "doctorate": 0.15, "secondary": 0.20, "primary": 0.05},
+        "income_weights": {"middle": 0.30, "upper_middle": 0.30, "lower_middle": 0.20, "high": 0.15, "low": 0.05},
+        "city_type_weights": {"urban": 0.35, "suburban": 0.30, "metropolitan": 0.25, "rural": 0.10},
+        "occupation_weights": {"professional": 0.80, "service": 0.10, "management": 0.10},
+        "marital_status_weights": {"married": 0.40, "single": 0.25, "partnered": 0.15, "divorced": 0.15, "widowed": 0.05}
+      },
+      "personality": {
+        "openness": [0.50, 0.75],
+        "conscientiousness": [0.60, 0.85],
+        "extraversion": [0.45, 0.70],
+        "agreeableness": [0.60, 0.85],
+        "neuroticism": [0.35, 0.60]
+      },
+      "values": {
+        "political_orientation_weights": {"center_left": 0.30, "center": 0.25, "left": 0.20, "center_right": 0.15, "right": 0.10},
+        "risk_aversion": [0.45, 0.70],
+        "collectivism": [0.50, 0.75],
+        "religiosity": [0.30, 0.60],
+        "trust_in_people": [0.50, 0.75],
+        "env_priority": [0.45, 0.70],
+        "gender_equality": [0.60, 0.85],
+        "immigration_openness": [0.50, 0.75]
+      },
+      "moral_foundations": {
+        "care": [0.75, 0.95],
+        "fairness": [0.60, 0.85],
+        "loyalty": [0.40, 0.65],
+        "authority": [0.40, 0.65],
+        "purity": [0.40, 0.65]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.40, 0.60],
+        "conformity": [0.40, 0.60],
+        "trust_in_authority": [0.50, 0.75]
+      }
+    },
+    "religious_leader": {
+      "demographics": {
+        "age": [30, 70],
+        "gender_weights": {"male": 0.65, "female": 0.32, "non_binary": 0.02, "other": 0.01},
+        "education_weights": {"master": 0.30, "bachelor": 0.30, "doctorate": 0.15, "secondary": 0.20, "primary": 0.05},
+        "income_weights": {"middle": 0.35, "lower_middle": 0.25, "upper_middle": 0.20, "low": 0.10, "high": 0.10},
+        "city_type_weights": {"suburban": 0.30, "urban": 0.25, "rural": 0.25, "metropolitan": 0.20},
+        "occupation_weights": {"professional": 0.70, "self_employed": 0.15, "management": 0.10, "retired": 0.05},
+        "marital_status_weights": {"married": 0.55, "single": 0.25, "widowed": 0.10, "divorced": 0.05, "partnered": 0.05}
+      },
+      "personality": {
+        "openness": [0.35, 0.60],
+        "conscientiousness": [0.60, 0.85],
+        "extraversion": [0.50, 0.80],
+        "agreeableness": [0.55, 0.80],
+        "neuroticism": [0.25, 0.50]
+      },
+      "values": {
+        "political_orientation_weights": {"center_right": 0.25, "right": 0.25, "center": 0.25, "center_left": 0.10, "far_right": 0.10, "left": 0.05},
+        "risk_aversion": [0.55, 0.80],
+        "collectivism": [0.65, 0.90],
+        "religiosity": [0.85, 0.98],
+        "trust_in_people": [0.45, 0.70],
+        "env_priority": [0.35, 0.60],
+        "gender_equality": [0.20, 0.50],
+        "immigration_openness": [0.35, 0.65]
+      },
+      "moral_foundations": {
+        "care": [0.55, 0.80],
+        "fairness": [0.40, 0.65],
+        "loyalty": [0.70, 0.90],
+        "authority": [0.75, 0.95],
+        "purity": [0.80, 0.98]
+      },
+      "behavioral_bias": {
+        "confirmation_bias": [0.55, 0.80],
+        "conformity": [0.40, 0.65],
+        "trust_in_authority": [0.65, 0.90]
+      }
+    }
+  }
+}

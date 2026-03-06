@@ -1,0 +1,70 @@
+{
+  "_description": "Big Five personality trait population distributions. Values are on a 0-1 scale. Based on IPIP-NEO normative data.",
+  "_source": "International Personality Item Pool (IPIP) normative samples",
+  "global": {
+    "openness": {"mean": 0.62, "std": 0.14},
+    "conscientiousness": {"mean": 0.58, "std": 0.15},
+    "extraversion": {"mean": 0.55, "std": 0.16},
+    "agreeableness": {"mean": 0.60, "std": 0.14},
+    "neuroticism": {"mean": 0.45, "std": 0.16}
+  },
+  "by_gender": {
+    "male": {
+      "openness": {"mean": 0.60, "std": 0.14},
+      "conscientiousness": {"mean": 0.56, "std": 0.15},
+      "extraversion": {"mean": 0.53, "std": 0.16},
+      "agreeableness": {"mean": 0.56, "std": 0.14},
+      "neuroticism": {"mean": 0.40, "std": 0.15}
+    },
+    "female": {
+      "openness": {"mean": 0.64, "std": 0.14},
+      "conscientiousness": {"mean": 0.60, "std": 0.15},
+      "extraversion": {"mean": 0.57, "std": 0.16},
+      "agreeableness": {"mean": 0.64, "std": 0.13},
+      "neuroticism": {"mean": 0.50, "std": 0.16}
+    }
+  },
+  "by_age_group": {
+    "18-25": {
+      "openness": {"mean": 0.65, "std": 0.14},
+      "conscientiousness": {"mean": 0.50, "std": 0.16},
+      "extraversion": {"mean": 0.60, "std": 0.15},
+      "agreeableness": {"mean": 0.55, "std": 0.14},
+      "neuroticism": {"mean": 0.52, "std": 0.16}
+    },
+    "26-40": {
+      "openness": {"mean": 0.63, "std": 0.14},
+      "conscientiousness": {"mean": 0.58, "std": 0.15},
+      "extraversion": {"mean": 0.56, "std": 0.16},
+      "agreeableness": {"mean": 0.59, "std": 0.14},
+      "neuroticism": {"mean": 0.46, "std": 0.16}
+    },
+    "41-60": {
+      "openness": {"mean": 0.60, "std": 0.13},
+      "conscientiousness": {"mean": 0.62, "std": 0.14},
+      "extraversion": {"mean": 0.53, "std": 0.16},
+      "agreeableness": {"mean": 0.62, "std": 0.13},
+      "neuroticism": {"mean": 0.42, "std": 0.15}
+    },
+    "61+": {
+      "openness": {"mean": 0.57, "std": 0.13},
+      "conscientiousness": {"mean": 0.65, "std": 0.13},
+      "extraversion": {"mean": 0.50, "std": 0.16},
+      "agreeableness": {"mean": 0.65, "std": 0.12},
+      "neuroticism": {"mean": 0.38, "std": 0.14}
+    }
+  },
+  "correlations": {
+    "_note": "Inter-trait correlations from van der Linden et al. 2010 meta-analysis",
+    "openness_conscientiousness": -0.05,
+    "openness_extraversion": 0.20,
+    "openness_agreeableness": 0.10,
+    "openness_neuroticism": -0.05,
+    "conscientiousness_extraversion": 0.10,
+    "conscientiousness_agreeableness": 0.20,
+    "conscientiousness_neuroticism": -0.30,
+    "extraversion_agreeableness": 0.15,
+    "extraversion_neuroticism": -0.30,
+    "agreeableness_neuroticism": -0.20
+  }
+}
